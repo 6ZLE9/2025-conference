@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>会议手册 - IICSPI 2025</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; padding: 0; background-color: #f5f5f5; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; background: #fff; min-height: 100vh; }
+        .header { padding: 15px; background: #fff; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        .header h1 { font-size: 18px; margin: 0; color: #1677ff; }
+        .lang-btn { font-size: 14px; padding: 4px 12px; border: 1px solid #1677ff; color: #1677ff; border-radius: 15px; background: none; cursor: pointer; }
+        .tabs { display: flex; background: #fff; border-bottom: 1px solid #eee; }
+        .tab-item { flex: 1; text-align: center; padding: 12px 0; font-size: 16px; font-weight: 500; color: #666; cursor: pointer; position: relative; }
+        .tab-item.active { color: #1677ff; border-bottom: 2px solid #1677ff; }
+        .content-area { padding: 15px; display: none; }
+        .content-area.active { display: block; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); padding: 15px; margin-bottom: 15px; border: 1px solid #eee; }
+        .card-title { font-size: 16px; font-weight: bold; margin-bottom: 10px; border-left: 4px solid #1677ff; padding-left: 10px; }
+        .info-row { margin-bottom: 8px; font-size: 14px; color: #555; }
+        .info-label { font-weight: bold; margin-right: 5px; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+        th, td { border: 1px solid #eee; padding: 8px; text-align: left; }
+        th { background-color: #fafafa; font-weight: 600; }
+        .time-col { white-space: nowrap; width: 85px; font-weight: bold; color: #1677ff; }
+        .expert-badge { background: #faad14; color: #fff; font-size: 12px; padding: 2px 6px; border-radius: 4px; margin-left: 5px; }
+        .private-notice { background: #fffbe6; border: 1px solid #ffe58f; padding: 10px; border-radius: 4px; font-size: 12px; color: #d46b08; margin-bottom: 15px; }
+        .en-content { display: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>2025 会议手册</h1>
+        <button class="lang-btn" onclick="toggleLang()" id="langBtn">English</button>
+    </div>
+
+    <div class="tabs">
+        <div class="tab-item active" onclick="switchTab('ieee', this)">IEEE 国际会议</div>
+        <div class="tab-item" onclick="switchTab('expert', this)">专家组闭门会</div>
+    </div>
+
+    <div id="tab-ieee" class="content-area active">
+        <div class="cn-content">
+            <div class="card">
+                <div class="card-title">会议概况</div>
+                <div class="info-row"><span class="info-label">会议：</span>IEEE第四届安全生产与信息化国际会议</div>
+                <div class="info-row"><span class="info-label">时间：</span>2025年12月26日 09:00 开始</div>
+                <div class="info-row"><span class="info-label">地点：</span>重庆科技大学 B117 会议室</div>
+            </div>
+            <div class="card">
+                <div class="card-title">上午议程 (09:00 - 12:00)</div>
+                <table>
+                    <thead><tr><th>时间</th><th>事项</th><th>嘉宾/地点</th></tr></thead>
+                    <tbody>
+                        <tr><td class="time-col">09:00-09:20</td><td>开幕式 & 致辞</td><td>图906</td></tr>
+                        <tr><td class="time-col">09:20-10:00</td><td>主题演讲：系统可信度</td><td>王迎旭 (院长)</td></tr>
+                        <tr><td class="time-col">10:00-10:40</td><td>大会报告：AI重构安全</td><td>李文正 (IEEE主席)</td></tr>
+                        <tr><td class="time-col">10:40-11:20</td><td>大会报告：电池寿命预测</td><td>李鹏华 (副院长)</td></tr>
+                        <tr><td class="time-col">11:20-12:00</td><td>成果发布：AIGC应急</td><td>贾东星 (总经理)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="card">
+                <div class="card-title">下午分组报告</div>
+                <div style="font-size:13px; color:#666;">
+                    时间：13:00 - 18:00<br>
+                    地点：I321, I319-1, I319-2, I325<br>
+                    主持人：陈国荣、刘玉川、葛继科、胡文金
+                </div>
+            </div>
+        </div>
+
+        <div class="en-content">
+            <div class="card">
+                <div class="card-title">Overview</div>
+                <div class="info-row"><span class="info-label">Event:</span>IICSPI 2025</div>
+                <div class="info-row"><span class="info-label">Date:</span>Dec 26, 2025</div>
+                <div class="info-row"><span class="info-label">Venue:</span>Room B117, CQUST</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Agenda (09:00 - 12:00)</div>
+                <table>
+                    <thead><tr><th>Time</th><th>Item</th><th>Speaker</th></tr></thead>
+                    <tbody>
+                        <tr><td class="time-col">09:00-09:20</td><td>Opening</td><td>Room 906</td></tr>
+                        <tr><td class="time-col">09:20-10:00</td><td>Keynote</td><td>Prof. Yingxu Wang</td></tr>
+                        <tr><td class="time-col">10:00-10:40</td><td>Plenary Report</td><td>Prof. Wenzheng Li</td></tr>
+                        <tr><td class="time-col">10:40-11:20</td><td>Plenary Report</td><td>Prof. Penghua Li</td></tr>
+                        <tr><td class="time-col">11:20-12:00</td><td>Achievement</td><td>Director Jia</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab-expert" class="content-area">
+        <div class="private-notice">⚠️ <strong>闭门会议：</strong> 仅限受邀专家</div>
+        <div class="card" style="border-left: 4px solid #faad14;">
+            <div class="card-title" style="border:none; padding:0;">专家组会议 <span class="expert-badge">闭门</span></div>
+            <div style="margin-top:10px;"></div>
+            <div class="info-row"><span class="info-label">时间：</span>14:30 - 16:00</div>
+            <div class="info-row"><span class="info-label">地点：</span>逸夫楼 321 会议室</div>
+        </div>
+        <div class="card">
+            <div class="card-title">下午议程</div>
+            <table>
+                <thead><tr><th>时间</th><th>内容</th></tr></thead>
+                <tbody>
+                    <tr><td class="time-col">14:30-16:00</td><td>1. 专家工作报告</td></tr>
+                    <tr><td class="time-col"></td><td>2. 审议管理制度</td></tr>
+                    <tr><td class="time-col"></td><td>3. 研讨工作要点</td></tr>
+                    <tr><td class="time-col"></td><td>4. 发布科技项目</td></tr>
+                    <tr><td class="time-col"></td><td>5. 十五五规划交流</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script>
+    function switchTab(tabId, element) {
+        document.querySelectorAll('.content-area').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('.tab-item').forEach(el => el.classList.remove('active'));
+        document.getElementById('tab-' + tabId).classList.add('active');
+        element.classList.add('active');
+    }
+    function toggleLang() {
+        const btn = document.getElementById('langBtn');
+        const cn = document.querySelector('.cn-content');
+        const en = document.querySelector('.en-content');
+        if (btn.innerText === 'English') {
+            cn.style.display = 'none'; en.style.display = 'block'; btn.innerText = '中文';
+        } else {
+            cn.style.display = 'block'; en.style.display = 'none'; btn.innerText = 'English';
+        }
+    }
+</script>
+
+</body>
+</html>
